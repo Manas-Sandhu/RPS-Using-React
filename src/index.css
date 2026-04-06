@@ -1,0 +1,148 @@
+/* Background */
+body {
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  font-family: system-ui, sans-serif;
+}
+
+/* Main container */
+#root {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 22px;
+  padding: 35px 30px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.45);
+  border: 1px solid rgba(255,255,255,0.08);
+  max-width: 720px;
+  width: 100%;
+  text-align: center;
+}
+
+/* General text blocks */
+h1, p {
+  font-size: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 10px 18px;
+  border-radius: 10px;
+  color: #e2e8f0;
+  border: 1px solid rgba(255,255,255,0.06);
+  width: fit-content;
+  margin: 8px auto;
+}
+
+/* Moves (top section) */
+h1:nth-of-type(1),
+h1:nth-of-type(2) {
+  font-size: 26px;
+  background: rgba(99, 102, 241, 0.18);
+  border: 1px solid rgba(99, 102, 241, 0.5);
+  padding: 12px 22px;
+}
+
+/* Buttons */
+button {
+  font-size: 34px;
+  padding: 14px 22px;
+  margin: 12px 8px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  color: white;
+  box-shadow: 
+    0 8px 18px rgba(0,0,0,0.5),
+    inset 0 1px 0 rgba(255,255,255,0.1);
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+button:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 
+    0 12px 25px rgba(168, 85, 247, 0.4),
+    0 0 12px rgba(168, 85, 247, 0.25);
+}
+
+/* Click */
+button:active {
+  transform: scale(0.96);
+}
+
+/* Winner */
+h1:nth-of-type(3) {
+  font-size: 24px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  color: #022c22;
+  border: none;
+  box-shadow: 0 6px 15px rgba(34,197,94,0.4);
+}
+
+/* Score container (your h1 with p inside) */
+h1:nth-of-type(4) {
+  background: rgba(255,255,255,0.04);
+  padding: 12px 10px;
+}
+
+/* Score lines */
+h1:nth-of-type(4) p {
+  background: none;
+  border: none;
+  margin: 4px 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+/* Streak */
+h1:nth-of-type(5) {
+  font-size: 20px;
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+  color: #3b2f00;
+  box-shadow: 0 6px 15px rgba(245,158,11,0.4);
+}
+
+/* Reset button */
+button:last-of-type {
+  font-size: 15px;
+  padding: 8px 18px;
+  background: linear-gradient(135deg, #ef4444, #f87171);
+  box-shadow: 0 6px 15px rgba(239,68,68,0.4);
+}
+
+button:last-of-type:hover {
+  box-shadow: 0 10px 20px rgba(239,68,68,0.5);
+}
+
+/* History title */
+h1:last-of-type(2) {
+  font-size: 22px;
+  margin-top: 15px;
+  background: rgba(168, 85, 247, 0.2);
+  border: 1px solid rgba(168, 85, 247, 0.4);
+}
+
+/* History items */
+p {
+  font-size: 15px;
+  text-align: left;
+  width: 100%;
+  max-width: 520px;
+  margin: 6px auto;
+  padding: 8px 12px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 6px;
+}
+
+/* Subtle divider feel */
+p:nth-child(odd) {
+  background: rgba(255,255,255,0.03);
+}
+
+/* Smooth UI */
+* {
+  transition: all 0.2s ease-in-out;
+}
